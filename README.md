@@ -3,11 +3,11 @@
 
 - 🔭 I’m currently working on **Medical Report Analysis and Risk Prediction System**
 
-- 🌱 I’m currently learning **Django, Flask, Machine Learning, Data Structures & Algorithms**
+- 🌱 I’m currently learning **Django, Machine Learning, Data Structures & Algorithms**
 
 - 👯 I’m looking to collaborate on **Python Full Stack Development Projects**
 
-- 💬 Ask me about **Python, Django, Flask, MySQL, Machine Learning,**
+- 💬 Ask me about **Python, Django, MySQL,**
 
 - 📫 How to reach me **janapatithrishasree@gmail.com**
 
